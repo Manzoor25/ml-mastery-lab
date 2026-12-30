@@ -1,0 +1,7 @@
+transfer_id,minutes_to_deadline,planned_route_minutes,queued_totes,hub_handoff
+rush,40,60,12,1
+tie-b,75,65,10,1
+loose,230,70,1,0
+tie-a,75,65,10,1
+normal,125,60,4,0
+deferred,150,85,6,0

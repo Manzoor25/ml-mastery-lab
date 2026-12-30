@@ -1,0 +1,45 @@
+{
+  "data": "synthetic",
+  "seed": 307,
+  "slots_per_shift": 5,
+  "train": {
+    "first_shift": 1,
+    "last_shift": 90,
+    "cases": 2700
+  },
+  "holdout": {
+    "first_shift": 91,
+    "last_shift": 120,
+    "cases": 900,
+    "late": 267
+  },
+  "baseline": {
+    "flagged": 150,
+    "flagged_late": 124,
+    "false_alarms": 26,
+    "missed_late": 143,
+    "precision_at_5": 0.8266666666666667,
+    "recall_at_5": 0.46441947565543074
+  },
+  "model": {
+    "flagged": 150,
+    "flagged_late": 129,
+    "false_alarms": 21,
+    "missed_late": 138,
+    "precision_at_5": 0.86,
+    "recall_at_5": 0.48314606741573035
+  },
+  "example_missed_transfer": {
+    "shift": 91,
+    "transfer_id": "S091-T08",
+    "minutes_to_deadline": 139,
+    "planned_route_minutes": 85,
+    "queued_totes": 9,
+    "hub_handoff": 0,
+    "actual_minutes": 142,
+    "late": true,
+    "model_probability": 0.24493886730206216,
+    "model_selected": false,
+    "baseline_selected": false
+  }
+}

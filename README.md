@@ -23,6 +23,14 @@ This is not a reading list. If a number is in a project README, it came from `re
 
 Finished project folders are linked from the table. Until a project is built, the path is the planned location, not a link to a missing file.
 
+## Dated portfolio projects
+
+These self-contained decision prototypes run alongside the curriculum, not in place of it. Read the [project stories](https://manzoor25.github.io/ml-mastery-lab/) or see the [playbook](PLAYBOOK.md), [backlog](BACKLOG.md), and [run log](LOG.md).
+
+| Pacific date | Prototype | Type | Held-out result | Project story |
+| --- | --- | --- | --- | --- |
+| 2026-12-29 | [Library transfer triage](projects/2026-12-29-library-transfer-triage/) | Classification and ranking | Found 129 vs. 124 of 267 late transfers on synthetic data, with 150 flags each | [Read the story](https://manzoor25.github.io/ml-mastery-lab/2026-12-29-library-transfer-triage.html) |
+
 ## Learning paths
 
 Content lands in curriculum order. The paths below are the intended order. If a folder is not in the repo yet, check [PROGRESS.md](PROGRESS.md) and take the closest finished project in that section. Do not invent the missing result.
