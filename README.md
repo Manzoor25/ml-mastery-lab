@@ -29,6 +29,7 @@ These self-contained decision prototypes run alongside the curriculum, not in pl
 
 | Pacific date | Prototype | Type | Held-out result | Project story |
 | --- | --- | --- | --- | --- |
+| 2026-12-30 | [Bakery demand planning](projects/2026-12-30-bakery-demand-planning/) | Forecasting | Weighted cost 5,705 vs. 6,800 for the same-weekday baseline across 510 synthetic item-days (16.1% lower) | [Read the story](https://manzoor25.github.io/ml-mastery-lab/2026-12-30-bakery-demand-planning.html) |
 | 2026-12-29 | [Library transfer triage](projects/2026-12-29-library-transfer-triage/) | Classification and ranking | Found 129 vs. 124 of 267 late transfers on synthetic data, with 150 flags each | [Read the story](https://manzoor25.github.io/ml-mastery-lab/2026-12-29-library-transfer-triage.html) |
 
 ## Learning paths

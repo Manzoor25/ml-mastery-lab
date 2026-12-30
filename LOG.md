@@ -2,6 +2,13 @@
 
 Dates use America/Los_Angeles. Results are prototype measurements, not production or customer outcomes.
 
+## 2026-12-30: Bakery demand planning
+
+- Selected the highest-ranked eligible ready idea, forecasting bakery quantities. No project was marked In progress; the previous published project was classification, so this is a different type.
+- Built a local prototype using generated synthetic demand for six items. The 510-item-day holdout covers days 280-364, after the fixed training cutoff at day 279. At a 3:1 shortage-to-leftover cost, the model's total weighted cost was 5,705 versus 6,800 for a recent-same-weekday baseline (16.1% lower).
+- Kept a visible miss: on day 341, simulated cinnamon-roll demand was 62; the model ordered 45 and incurred 51 weighted cost versus the baseline's 24. Raw decisions and metrics are in the [project results](projects/2026-12-30-bakery-demand-planning/results/).
+- Fresh Python 3.12 environments installed the pinned dependencies; all five project tests and the repository's 115 tests passed, and `main.py` regenerated the reported metrics. Ruff checks passed and Gitleaks found no leaks in the source tree. No external, employer, client, or personal data was used.
+
 ## 2026-12-29: Library transfer triage
 
 - Selected the first [backlog](BACKLOG.md) idea, classification and ranking under a fixed courier budget. Used this existing repository and left its learning curriculum unchanged.
