@@ -1,0 +1,55 @@
+{
+  "data": "synthetic",
+  "seed": 1630,
+  "items": [
+    "sourdough",
+    "baguette",
+    "croissant",
+    "blueberry_muffin",
+    "cinnamon_roll",
+    "oat_cookie"
+  ],
+  "history_days": 365,
+  "training": {
+    "last_day": 279,
+    "uncensored_item_days": 1088
+  },
+  "holdout": {
+    "first_day": 280,
+    "last_day": 364,
+    "item_days": 510,
+    "stockout_item_days": 132
+  },
+  "order_policy": {
+    "quantile": 0.75,
+    "underage_cost_per_item": 3,
+    "overage_cost_per_item": 1
+  },
+  "methods": {
+    "baseline": {
+      "weighted_cost": 6800,
+      "cost_per_item_day": 13.333333333333334,
+      "item_days": 510,
+      "underforecast_item_days": 247,
+      "overforecast_item_days": 240
+    },
+    "model": {
+      "weighted_cost": 5705,
+      "cost_per_item_day": 11.186274509803921,
+      "item_days": 510,
+      "underforecast_item_days": 180,
+      "overforecast_item_days": 307
+    }
+  },
+  "visible_failure": {
+    "day": 341,
+    "item": "cinnamon_roll",
+    "actual_demand": 62,
+    "observed_sales": 62,
+    "baseline_order": 54,
+    "model_order": 45,
+    "baseline_cost": 24,
+    "model_cost": 51,
+    "stockout": false
+  }
+}
